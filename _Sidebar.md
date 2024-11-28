@@ -2,7 +2,7 @@
 - [Expressions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Expressions)
   - [Collections](https://github.com/andrewk17111/CalcExpr.NET/wiki/Collections)
   - [Terminals](https://github.com/andrewk17111/CalcExpr.NET/wiki/Terminals)
-  - Functions
+  - [Functions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Functions)
   - Operators
   - Constant
   - Parentheses
