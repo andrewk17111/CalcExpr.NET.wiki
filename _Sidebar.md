@@ -3,7 +3,7 @@
   - [Collections](https://github.com/andrewk17111/CalcExpr.NET/wiki/Collections)
   - [Terminals](https://github.com/andrewk17111/CalcExpr.NET/wiki/Terminals)
   - [Functions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Functions)
-  - Operators
+  - [Operators](https://github.com/andrewk17111/CalcExpr.NET/wiki/Operators)
   - Constant
   - Parentheses
   - Variable
