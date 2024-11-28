@@ -1,7 +1,7 @@
 - [Home](https://github.com/andrewk17111/CalcExpr.NET/wiki)
 - [Expressions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Expressions)
   - [Collections](https://github.com/andrewk17111/CalcExpr.NET/wiki/Collections)
-  - Terminals
+  - [Terminals](https://github.com/andrewk17111/CalcExpr.NET/wiki/Terminals)
   - Functions
   - Operators
   - Constant
