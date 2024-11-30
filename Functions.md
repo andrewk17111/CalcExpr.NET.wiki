@@ -36,6 +36,6 @@ A function call is used to apply a function to a list of parameters.
 - `Arguments`: An array of provided arguments
 
 ### Syntax
-The syntax for a set is a comma separated list of expressions wrapped in open and closing curly braces.
+The syntax for a function call is the name of the function, followed by an open parenthesis and then a comma separated list of expressions, followed by a closing parenthesis.
 
-**Examples**: `{1,2,3}` or `{3 + 4, -7, pi, pi}`
+**Examples**: `dist(1, 3, 5, 8)`, `f(x)`, `max([1, 2, 3, 4, pi, 0, e])`
