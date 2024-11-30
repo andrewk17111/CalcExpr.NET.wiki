@@ -5,5 +5,5 @@
   - [Functions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Functions)
   - [Operators](https://github.com/andrewk17111/CalcExpr.NET/wiki/Operators)
   - [Constant](https://github.com/andrewk17111/CalcExpr.NET/wiki/Constant)
-  - Parentheses
+  - [Parentheses](https://github.com/andrewk17111/CalcExpr.NET/wiki/Parentheses)
   - Variable
