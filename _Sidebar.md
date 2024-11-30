@@ -6,4 +6,4 @@
   - [Operators](https://github.com/andrewk17111/CalcExpr.NET/wiki/Operators)
   - [Constant](https://github.com/andrewk17111/CalcExpr.NET/wiki/Constant)
   - [Parentheses](https://github.com/andrewk17111/CalcExpr.NET/wiki/Parentheses)
-  - Variable
+  - [Variable](https://github.com/andrewk17111/CalcExpr.NET/wiki/Variable)
