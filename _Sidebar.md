@@ -4,6 +4,6 @@
   - [Terminals](https://github.com/andrewk17111/CalcExpr.NET/wiki/Terminals)
   - [Functions](https://github.com/andrewk17111/CalcExpr.NET/wiki/Functions)
   - [Operators](https://github.com/andrewk17111/CalcExpr.NET/wiki/Operators)
-  - Constant
+  - [Constant](https://github.com/andrewk17111/CalcExpr.NET/wiki/Constant)
   - Parentheses
   - Variable
