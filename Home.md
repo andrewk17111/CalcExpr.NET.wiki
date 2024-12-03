@@ -1,7 +1,7 @@
 # **This wiki is under construction. All information is subject to change.**
 
 ## Overview
-CalcExpr.NET is a flexible .NET 8 ``library for parsing and evaluating mathematical expressions. It is designed to be simple to integrate and use in any .NET application.
+CalcExpr.NET is a flexible .NET 8 library for parsing and evaluating mathematical expressions. It is designed to be simple to integrate and use in any .NET application.
 
 ### Key Features:
 - **Easy Integration**: Quickly add mathematical expression parsing capabilities to your .NET project.
