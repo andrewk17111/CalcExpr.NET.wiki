@@ -13,7 +13,7 @@ CalcExpr.NET is a flexible .NET 8 ``library for parsing and evaluating mathemati
 ### Prerequisites
 To use CalcExpr.NET, you need to have:
 - .NET Core 8 or higher
-- Visual Studio 2017 or higher
+- Visual Studio, Visual Studio Code, or another code editor
 
 ### Installation
 #### From NuGet Using Visual Studio
