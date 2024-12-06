@@ -12,18 +12,23 @@
 Attributes
 - BuiltInFunctionAttribute
 - ElementwiseAttribute
+
 Context
 - ExpressionContext
 - ExpressionContextFunctions
+
 Exceptions
 - ArgumentValueException
 - InvalidAssignmentException
 - UnbalancedParenthesesException
+
 Expressions
+
 Extensions
 - EnumerableExtensions
 - FunctionExtensions
 - TokenEnumerableExtensions
+
 FunctionAttributes
 - FunctionAttribute
 - ConditionalAttributes
@@ -40,12 +45,14 @@ FunctionAttributes
   - AsBooleanAttribute
   - AsNumberAttribute
   - PreprocessAttribute
+
 NativeFunctions
 - CollectionFunctions
 - FactorialFunctions
 - LogicalFunctions
 - StatisticalFunctions
 - TrigonometricFunctions
+
 Parsing
 - Defaults
   - MatchFunctions
@@ -64,6 +71,7 @@ Parsing
 - Parser
 - ParserCache
 - TokenMatch
+
 Tokenization
 - Rules
   - CharSetRule
@@ -82,6 +90,7 @@ Tokenization
   - Token
   - WordToken
 - Tokenizer
+
 TypeConverters
 - BooleanTypeConverter
 - DecimalTypeConverter
